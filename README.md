@@ -7,7 +7,7 @@ O conceito: **rolar a página é pilotar uma câmera**. Ela mergulha em cada cen
 feito de argila, sai pelo telhado e voa até a próxima: showroom, test drive, inspeção, financiamento,
 entrega e, por fim, o carro com o botão de agendamento. São seis cenas num só voo, sem cortes.
 
-**Ver online:** https://patrickbrayam911.github.io/Automotivo-scroll3d/
+**Ver online:** https://patrickbrayam911.github.io/AUTOMOTIVO/
 
 | Test drive | Inspeção |
 |---|---|
